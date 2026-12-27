@@ -1,8 +1,8 @@
 # DigiLog stats
 
-Updated 2026-12-26 by the "Save traffic stats" workflow.
+Updated 2026-12-27 by the "Save traffic stats" workflow.
 
-- Views, last 14 days: **1** (1 unique visitors)
+- Views, last 14 days: **0** (0 unique visitors)
 - APK downloads, all releases: **56**
 
 Daily history: views.csv, clones.csv, downloads.csv; where visitors came from: referrers.csv, pages.csv.
