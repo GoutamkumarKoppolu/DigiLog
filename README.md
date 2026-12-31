@@ -1,6 +1,6 @@
 # DigiLog stats
 
-Updated 2026-12-30 by the "Save traffic stats" workflow.
+Updated 2026-12-31 by the "Save traffic stats" workflow.
 
 - Views, last 14 days: **1** (1 unique visitors)
 - APK downloads, all releases: **56**
